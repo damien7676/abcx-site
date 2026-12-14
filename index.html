@@ -204,6 +204,14 @@ header{background:linear-gradient(100deg,#062a50 0%,#0b5ea8 50%,#062a50 100%);ba
 #cgu .x{float:right;font-size:1.6rem;line-height:1;text-decoration:none;color:#073563}
 @media(max-width:600px){#cgu .box{padding:22px 18px 26px}}
 @media(max-width:859px){footer{padding-bottom:5.5rem}}
+
+/* Sapin de Noël du bandeau */
+.sapin{flex:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.25))}
+.sapin circle{animation:scintille 1.6s ease-in-out infinite}
+.sapin .l2{animation-delay:.55s}
+.sapin .l3{animation-delay:1.1s}
+@keyframes scintille{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.sapin circle{animation:none}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutomotiveBusiness", "@id": "https://www.abcx.fr/#centre", "name": "ABCX – Contrôle technique Autosécurité", "alternateName": "ABCX", "description": "Centre de contrôle technique automobile du réseau Autosécurité à Bacqueville-en-Caux.", "url": "https://www.abcx.fr/", "telephone": "+33235851010", "brand": {"@type": "Brand", "name": "Autosécurité"}, "address": {"@type": "PostalAddress", "streetAddress": "23 route de la Croix Saint-Léonard", "postalCode": "76730", "addressLocality": "Bacqueville-en-Caux", "addressRegion": "Normandie", "addressCountry": "FR"}, "areaServed": {"@type": "City", "name": "Bacqueville-en-Caux"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "12:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "13:30", "closes": "17:30"}], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Contrôle technique automobile"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Contre-visite"}}]}</script>
 </head>
@@ -222,7 +230,7 @@ header{background:linear-gradient(100deg,#062a50 0%,#0b5ea8 50%,#062a50 100%);ba
 </header>
 
 <main id="accueil">
-  <div role="alert" style="background:#c62828;color:#fff;text-align:center;padding:1rem 1.2rem;font-weight:800;font-size:clamp(1.05rem,2.6vw,1.4rem);line-height:1.35;border-bottom:4px solid #ffc42b">⚠️ Le centre est fermé du 7 décembre 2026 au 7 février 2027 inclus.<br><span style="display:inline-block;margin-top:.35rem;color:#ffc42b">🎄 Bonnes fêtes de fin d'année ! 🎉</span></div>
+  <div role="alert" style="background:#c62828;color:#fff;text-align:center;padding:1rem 1.2rem;font-weight:800;font-size:clamp(1.05rem,2.6vw,1.4rem);line-height:1.35;border-bottom:4px solid #ffc42b">⚠️ Le centre est fermé du 7 décembre 2026 au 7 février 2027 inclus.<br><span class="voeux" style="display:inline-flex;align-items:center;gap:.6rem;margin-top:.45rem;color:#ffc42b"><svg class="sapin" viewBox="0 0 60 76" width="46" height="58" aria-hidden="true" focusable="false"><polygon points="30,4 33,11 41,11 35,16 37,24 30,19 23,24 25,16 19,11 27,11" fill="#ffc42b"/><polygon points="30,16 46,38 38,38 52,56 40,56 56,70 4,70 20,56 8,56 22,38 14,38" fill="#1f8a4c"/><rect x="26" y="70" width="8" height="6" rx="1" fill="#7a4a24"/><circle class="l1" cx="26" cy="34" r="2.6" fill="#ffc42b"/><circle class="l2" cx="36" cy="44" r="2.6" fill="#fff"/><circle class="l3" cx="22" cy="50" r="2.6" fill="#5aa6ea"/><circle class="l1" cx="38" cy="60" r="2.6" fill="#ffc42b"/><circle class="l2" cx="18" cy="64" r="2.6" fill="#fff"/><circle class="l3" cx="30" cy="54" r="2.6" fill="#ff6b6b"/><circle class="l2" cx="44" cy="66" r="2.6" fill="#5aa6ea"/></svg><span>Bonnes fêtes de fin d'année ! 🎉</span></span></div>
   <div class="hero">
     <div class="wrap">
       <div class="hero-text">
